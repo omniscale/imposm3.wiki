@@ -1,0 +1,1 @@
+Feel free to add some performance numbers on the [[Benchmarks]] page.
