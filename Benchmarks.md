@@ -21,3 +21,16 @@ Don't forget to state:
 * total time: **4h53m**
     * read: 22m
     * write: 3h23
+
+### Amazon EC2 i2.xlarge instance, 30.5GB RAM, 800 GB instancestore
+* Imposm 3, build 20140702
+* full planet file
+* example mapping
+* Non-diff mode
+* size of cache: 42 GB
+* total time:
+    * read: 49m
+    * write: 3h59m
+    * generalize: 41m
+    * index: 1h1m
+    * optimize: ???
