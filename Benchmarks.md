@@ -28,9 +28,9 @@ Don't forget to state:
 * example mapping
 * Non-diff mode
 * size of cache: 42 GB
-* total time:
+* total time: **9h17m**
     * read: 49m
     * write: 3h59m
     * generalize: 41m
     * index: 1h1m
-    * optimize: ???
+    * optimize: 2h46m
