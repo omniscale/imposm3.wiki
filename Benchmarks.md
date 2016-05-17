@@ -39,6 +39,6 @@ Don't forget to state:
 * Imposm3 0.2.0 (built with homebrew including brew python) 
 * full planet file
 * full admin_level extraction https://gist.github.com/127/e658eafde6166b55399480985c4643b8
-* /Users/{USER}/bin/imposm3 import -config config.json -read planet-latest.osm.pbf -write -optimize 
+* imposm3 import -config config.json -read planet-latest.osm.pbf -write -optimize 
 * caching took 1h7m; other important lines https://gist.github.com/127/e4c7cf5f34a59fd5b507f1c0d5005385
 * outers storage cache https://gist.github.com/127/63e042019eabae416bb9aa4142605ca3
